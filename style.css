@@ -1,0 +1,323 @@
+html{
+	background:linear-gradient(#bfc2c7,#ffff);
+	font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+#nav-bar{
+	background:white;
+	margin-top:100px;
+	margin-bottom:175px;
+	
+}
+
+#nav-bar ul{
+	display:block;
+	position:absolute;
+	left:10px;
+	top:30px;
+	margin-top:275px;
+	text-align:center;
+	left:5px;
+}
+
+#nav-bar li{
+	padding:10px;
+}
+
+#nav-bar a{
+	text-decoration:none;
+	color:black;
+
+}
+
+#nav-bar a:hover{
+	color:#02b1d4;
+}
+
+@media (min-width:769px)
+{
+	#nav-bar ul{
+		top:0px;
+	}
+	#nav-bar a{
+		font-size:30px;
+	}
+}
+
+#nav-image-bala{
+	width:125px;
+	height:125px;
+	border-radius:10px;
+	margin-left:20%;
+	margin-top:20px;
+	margin-bottom:10px;
+}
+
+
+#main{
+	display: grid;
+	grid-template-columns:1.2fr 5fr;
+	align:center;
+	height:auto;
+	width:1000px;
+	background:linear-gradient(#878c94,#90a8f0);
+	padding:15px;
+	margin:auto;
+
+}
+
+#AEimage{
+	width:255px;
+	height:250px;
+	border:solid black 2px;
+	border-radius:10px;
+	margin-left:33%;
+}
+
+#name{
+	font-size:40px;
+	text-align:center;
+	color:white;
+	font-weight:200;
+}
+
+
+#who{
+	font-size:27px;
+	text-align:center;
+	font-style:italic;
+	color:black;
+}
+
+
+.info{
+	font-size:21.5px;
+	text-align:center;
+	color:white;
+}
+
+#about{
+	background:linear-gradient(#6694de,#bcd2f5);
+}
+
+#about h1{
+	font-size:40px;
+	color:white;
+	text-align:center;
+	padding-top:20px;
+}
+
+#about p{
+	font-size:20px;
+	font-weight:bold;
+	padding:10px;
+	padding-top:2px;
+}
+
+
+#achievements {
+	background:linear-gradient(#0543fc,#75c7f0);
+	height:auto;
+	width:1000px;
+	margin-left:25px;
+}
+
+#achievements h1{
+	font-size:40px;
+	color:white;
+	text-align:center;
+	padding-top:20px;
+}
+
+#achievement-1{
+	display:flex;
+}
+#achievement-1 img{
+	align:left;
+	margin-left:10px;
+	border:solid #FFD700 5px;
+	border-radius:10px;
+	margin-right:10px;
+	margin-top:15px;
+
+}
+
+#achievement-2{
+	display:flex;
+}
+
+#achievement-2 img{
+	align:right;
+	margin-left:10px;
+	border:solid #FFD700 5px;
+	border-radius:10px;
+	margin-right:10px;
+	margin-top:15px;
+}
+
+#a-images2{
+	width:150px;
+	height:150px;
+}
+
+#a-images1{
+	width:150px;
+	height:150px;
+	margin-bottom:10px;
+}
+
+#achievement-1 h4{
+	color:#fcd303;
+	font-size:25px;
+	font-weight:bold;
+	font-style:italic;
+	margin-left:5px;
+	margin-right:2px;
+	margin-top:7px;
+	padding-top:30px;
+
+}
+
+#achievement-2 h4{
+	color:#fcd303;
+	font-size:25px;
+	font-weight:bold;
+	font-style:italic;
+	margin-left:5px;
+	margin-right:2px;
+	margin-top:25px;
+	padding-top:30px;
+
+}
+
+#r-text{
+	text-align:center;
+}
+
+
+#Photos{
+	overflow:hidden;
+	width:1000px;
+    height:250px;
+    background-color:#00d5ff;
+    margin-right:30px;
+    margin-left:30px;
+    margin-top:40px;
+    padding-top:25px;
+    padding-bottom:25px;
+    border:solid 5px black;
+    border-radius:40px;
+}
+
+#Photos h1{font-size:40px;
+	color:white;
+	text-align:center;
+	padding-top:20px;
+	margin-top:2px;
+}
+
+#photo-loop{
+	display:flex;
+    animation:loop 25s linear infinite;
+    animation-delay:0s;
+}
+
+#photo-loop img{
+            margin-right:20px;
+            width:150px;
+            height:150px;
+}
+@keyframes loop {
+            0% {
+                transform: translateX(0%);
+            }
+            100%{
+            	transform: translateX(-370%);
+            }
+   
+}
+
+
+
+#content{
+	background:linear-gradient(#bdf2ff,#7c9ede);
+}
+
+#content blockquote{
+	font-style:italic;
+	font-weight:bolder;
+	color:#ffffff;
+	font-size:45px;
+	text-align:center;
+	margin-bottom:2px;
+}
+
+#content h2{
+	font-weight:bold;
+	color:#000000;
+	font-size:40px;
+	text-align:center;
+	margin-top:1px;
+}
+
+#content p{
+	color:#000000;
+	font-size:28px;
+	text-align:center;
+	margin-top:1px;
+}
+
+#content ul{
+	display:flex;
+	justify-content: center;
+	padding-bottom:20px;
+}
+
+#content li{
+	margin: 0 10px;
+}
+
+
+#content ul li a i {
+  font-size: 30px; 
+}
+
+#content ul li a i:hover {
+  font-size: 35px; 
+}
+
+#content ul li a i.fa-wikipedia-w {
+  color: #636466; /* Wikipedia gray */
+}
+
+#content ul li a i.fa-youtube {
+  color: #FF0000; /* YouTube red */
+}
+
+#content ul li a i.fa-tiktok {
+  color: #332f33; /* TikTok black */
+}
+
+#content ul li a i.fa-instagram {
+  color: #f705f7; /* Instagram pink */
+}
+
+
+
+#content ul li a i.fa-wikipedia-w:hover {
+  color: #4a4b4c; /* darker gray */
+}
+
+#content ul li a i.fa-youtube:hover {
+  color: #cc0000; /* darker red */
+}
+
+#content ul li a i.fa-tiktok:hover {
+  color: #1a1a1a; /* dark gray */
+}
+
+#content ul li a i.fa-instagram:hover {
+  color: #b004b0; /* darker pink */
+}
